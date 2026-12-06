@@ -48,7 +48,7 @@ Jiefeng Zhou, **Sheng Di**, Yanfei Guo, Yuhao Guo, Linqi Zhang, Kai Zhao, Rajeev
 
 Changqing Li, **Sheng Di**, Kai Zhao, Wenqian Dong, "LLM Agents Meet Lossy Compression: Benchmark, Demystify and Optimize across HPC Architectures", in IEEE/ACM The International Conference for High Performance computing, Networking, Storage and Analysis (***IEEE/ACM SC2026***), 2026, [![pdf](assets/images/pdflogo.png)](https://web.cels.anl.gov/~sdi/coming-soon.html).
 
-Bo Jiang, Youyuan Liu, Taolue Yang, **Sheng Di**, Sian Jin, "3D Gaussian Splatting for Scientific Particle Data Compression and Rendering", in IEEE/ACM The International Conference for High Performance computing, Networking, Storage and Analysis (***IEEE/ACM SC2026***), 2026, [![pdf](assets/images/pdflogo.png)](https://web.cels.anl.gov/~sdi/coming-soon.html).
+Bo Jiang, Youyuan Liu, Taolue Yang, **Sheng Di**, Sian Jin, "3D Gaussian Splatting for Scientific Particle Data Compression and Rendering", in IEEE/ACM The International Conference for High Performance computing, Networking, Storage and Analysis (***IEEE/ACM SC2026***), 2026, [![pdf](assets/images/pdflogo.png)](https://web.cels.anl.gov/~sdi/coming-soon.html). **best reproducibility award**
 
 Youyuan Liu, Bo Jiang, Taolue Yang, **Sheng Di**, Robert Underwood, Sian Jin, "TOPIQ: Statistical Error Propagation for Quantity-of-Interest Prediction under Lossy Compression", in IEEE/ACM The International Conference for High Performance computing, Networking, Storage and Analysis (***IEEE/ACM SC2026***), 2026, [![pdf](assets/images/pdflogo.png)](https://web.cels.anl.gov/~sdi/coming-soon.html).
 
