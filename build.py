@@ -118,7 +118,7 @@ def highlight_awards(html):
             result.append(part)
         elif inside:
             part = re.sub(
-                r'<strong>((?:best (?:paper|poster|student paper)|(?:1st|2nd|3rd) place)[^<]*)</strong>',
+                r'<strong>((?:best (?:paper|poster|student paper|reproducibility)|(?:1st|2nd|3rd) place)[^<]*)</strong>',
                 r'<span class="award"><strong>\1</strong></span>',
                 part,
                 flags=re.IGNORECASE,
